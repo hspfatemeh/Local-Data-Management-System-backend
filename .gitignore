@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# PyCharm
+*.iml
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Alembic cache
+.alembic/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Uploaded files
+storage/
+uploads/
+
+# Bytecode
+*.pyo
+*.pyd
