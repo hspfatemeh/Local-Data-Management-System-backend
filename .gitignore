@@ -10,6 +10,7 @@ env/
 
 # Environment Variables
 .env
+.env.*
 
 # IDE
 .idea/

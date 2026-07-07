@@ -4,30 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b3386367-3dae-45f8-96fd-257c71f25601" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/NLPOnText.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/database/connection.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/database/init_db.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/database/session.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/models/episode.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/routers/dictionary.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/routers/episodes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/episode.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/dictionary.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/srt_parser.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/subtitle_processor.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/tokenizer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_main.http" afterDir="false" />
-    </list>
+    <list default="true" id="b3386367-3dae-45f8-96fd-257c71f25601" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -60,7 +37,7 @@
   "keyToString": {
     "FastAPI.NLPOnText.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "C:/Users/User/PycharmProjects/NLPOnText",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -116,7 +93,7 @@
       <workItem from="1781984824617" duration="1239000" />
       <workItem from="1782033668730" duration="7938000" />
       <workItem from="1782847205299" duration="44000" />
-      <workItem from="1783425666768" duration="685000" />
+      <workItem from="1783425666768" duration="1281000" />
     </task>
     <servers />
   </component>
